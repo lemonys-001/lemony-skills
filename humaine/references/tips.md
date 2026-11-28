@@ -19,4 +19,4 @@ Optional moves. Skip any that fight the strict rules above; the rules win.
 
 ## Motion
 
-- **No default `ease` or `linear` for interactive motion:** use a spring or `cubic-bezier(0.22, 1, 0.36, 1)`. Linear is still right for constant motion like spinners and marquees, never for an entrance.
+See [motion.md](motion.md) for the full set of motion rules.
