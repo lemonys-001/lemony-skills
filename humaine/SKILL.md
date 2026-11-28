@@ -1,6 +1,6 @@
 ---
 name: humaine
-description: "Make a UI feel human instead of machine-made by subtracting the AI tells and adding real UX behavior. Use when asked to make a screen more human, humanish, less AI-looking, less templated, or to apply UX laws and heuristics, and when auditing an existing interface for inherited defaults. Works on landing pages, app screens, dashboards and components. Covers 10 strict UI rules, the 20 slop tells to remove, the 20 UX laws to implement, interaction states, detail checks and a final audit. For a full redesign or award-level craft, use charles-unslop or charles-unreasonable-craft instead."
+description: "Make a UI feel human instead of machine-made by subtracting the AI tells and adding real UX behavior. Use when asked to make a screen more human, humanish, less AI-looking, less templated, or to apply UX laws and heuristics, and when auditing an existing interface for inherited defaults. Works on landing pages, app screens, dashboards and components. Covers strict UI and page rules, the 20 slop tells to remove, the 20 UX laws to implement, implementation details, 20 motion rules, craft tips and a final audit. For a full redesign or award-level craft, use charles-unslop or charles-unreasonable-craft instead."
 ---
 
 # Humaine
