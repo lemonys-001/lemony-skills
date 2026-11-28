@@ -38,6 +38,16 @@ Non-negotiable on every screen, before any judgment call.
 - **Include All States:** Style hover, focus, active, loading, empty and error states, not just the ideal layout.
 - **Content-Driven Layout:** Copy concise and realistic, one clear primary action per screen.
 
+## Page rules
+
+- **Two typefaces max:** one for headings, one for body and UI. Rule 6 still caps sizes and weights.
+- **One icon library,** one stroke weight. No sparkles for AI.
+- **Don't center every section.** Left-align text and let content set asymmetric widths. One deliberate grid break is fine; systematic off-centering is not.
+- **Crisp 1px borders or a surface step,** never 3D blobs, heavy shadows or glassmorphism.
+- **No device mockups.** Show cropped, real UI or a live preview instead of a screenshot inside a laptop frame.
+- **Skeletons or immediate render,** not a spinner on every panel.
+- **One primary CTA per viewport.** Don't repeat "Get started"; the same action twice reads as panic.
+
 ## Run it
 
 1. **Audit.** Screenshot the screen at its real size, and at the smallest size it will be seen. List every visible choice: each icon, line, badge, caption, container, word and motion. Note the ones nobody would defend.
