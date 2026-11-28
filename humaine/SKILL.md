@@ -44,7 +44,7 @@ Non-negotiable on every screen, before any judgment call.
 2. **Decide the direction in one line.** What the product does, for whom, and the one thing this screen is for. Every later choice is checked against it. If the brief is silent, assume a specific product and say so.
 3. **Subtract.** Walk [references/less.md](references/less.md). For every element ask: *what breaks if this is gone?* "It adds interest" and "it fills space" don't count. Delete, then walk again, because deletions expose each other.
 4. **Add.** Walk [references/add.md](references/add.md). Pick the laws that do real work on this screen and implement them as observable behavior, not decoration. If it still reads as a template, try the optional craft moves in [references/tips.md](references/tips.md).
-5. **States and details.** Run the table below. Missing states are the highest-signal tell, because a screenshot can't show them and a real product always has them.
+5. **States and details.** Run the table below, then the implementation details in [references/details.md](references/details.md). Missing states are the highest-signal tell, because a screenshot can't show them and a real product always has them.
 6. **Verify.** Look again at real size and at the smallest size. Then run the final audit.
 
 ## States and details
